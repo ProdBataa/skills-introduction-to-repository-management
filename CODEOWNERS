@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @ProdBataa
+/src/backend/database.py      @ProdBataa
+/src/backend/routers/auth.py  @ProdBataa
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @ProdBataa
